@@ -1,0 +1,4 @@
+Source: Open-Meteo Forecast API, Berlin (52.52N, 13.405E). https://open-meteo.com/en/docs
+Variables: temperature_2m_max, temperature_2m_min, wind_speed_10m_max, shortwave_radiation_sum.
+Fetch date: 2027-01-02. Timezone: Europe/Berlin. Forecast days: 7.
+Sample rows: 7. CC BY 4.0. Client, rollout and revenue figures are simulated.
